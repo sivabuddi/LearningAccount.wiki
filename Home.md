@@ -6,6 +6,7 @@
 
 
 2. Result Part
+![](https://github.com/sivabuddi/LearningAccount/blob/main/Result/result.png)
 
 
  
