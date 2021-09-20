@@ -1,7 +1,11 @@
 
+ ## Assignment 1 
 
- https://github.com/sivabuddi/LearningAccount/blob/main/Result/coding.png
- 
+1. Coding Part
+
+
+2. Result Part
+
  
 
 
